@@ -19,9 +19,7 @@ A tarefa foi realizada na plataforma Digital, que reproduz funções lógicas do
 
 # 3. Vídeo
 
-[![Vídeo de Demonstração](https://img.youtube.com/vi/3SC2xrHSuDc/0.jpg)](https://youtu.be/3SC2xrHSuDc)
+[![Vídeo de Demonstração](https://img.youtube.com/vi/EkyqNlCtNuY/0.jpg)](https://youtu.be/EkyqNlCtNuY)
 
 
-**LINK DO VÍDEO:** https://drive.google.com/file/d/1m48qFPju06Nado-DwJ3tW61sr9_66gtP/view?usp=sharing
-
-**LINK DO VÍDEO:** https://youtu.be/3SC2xrHSuDc 
+**LINK DO VÍDEO:** https://www.youtube.com/watch?v=EkyqNlCtNuY
